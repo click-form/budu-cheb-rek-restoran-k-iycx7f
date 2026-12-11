@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Галерея — budu CheBöREK</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-name">budu CheBöREK</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+          <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+          <li><a href="services.html" data-i18n="nav_menu">Меню</a></li>
+          <li><a href="gallery.html" class="active" data-i18n="nav_gallery">Галерея</a></li>
+          <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+        </ul>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Бронювання</a></nav>
+      <div class="header-controls">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Відчинити меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container page-header">
+      <h1 data-i18n="gallery_h1">Фотогалерея</h1>
+      <p class="page-subtitle" data-i18n="gallery_subtitle">Візуальна атмосфера ресторану</p>
+    </div>
+
+    <section class="content-section">
+      <div class="container">
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="images/photo-02.jpg" alt="budu CheBöREK інтер'єр 1" loading="lazy">
+            <figcaption data-i18n="cap_1">Затишний інтер'єр закладу</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="images/photo-03.jpg" alt="budu CheBöREK страви" loading="lazy">
+            <figcaption data-i18n="cap_2">Традиційні страви кримськотатарської кухні</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="images/photo-04.jpg" alt="budu CheBöREK атмосфера" loading="lazy">
+            <figcaption data-i18n="cap_3">Подача та обслуговування</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p>&copy; 2025 budu CheBöREK. <span data-i18n="footer_rights">Всі права захищені.</span></p>
+      <p>вулиця Жупна, 4, Дрогобич</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
